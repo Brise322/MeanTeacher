@@ -1,0 +1,129 @@
+===== 平均指标 =====
+树突: Dice=0.2882, Jaccard=0.2042, Precision=0.3658, Recall=0.3982
+棘突: Dice=0.0323, Jaccard=0.0323, Precision=0.0323, Recall=0.0323
+
+===== 单图像指标 =====
+
+图像 x5:
+树突: Dice=0.2978, Jaccard=0.1750
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x20:
+树突: Dice=0.4274, Jaccard=0.2718
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x21:
+树突: Dice=0.4841, Jaccard=0.3194
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x4:
+树突: Dice=0.5000, Jaccard=0.3333
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x6:
+树突: Dice=0.2988, Jaccard=0.1756
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x23:
+树突: Dice=1.0000, Jaccard=1.0000
+棘突: Dice=1.0000, Jaccard=1.0000
+
+图像 x22:
+树突: Dice=0.0072, Jaccard=0.0036
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x7:
+树突: Dice=0.0000, Jaccard=0.0000
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x3:
+树突: Dice=1.0000, Jaccard=1.0000
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x26:
+树突: Dice=0.1401, Jaccard=0.0753
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x27:
+树突: Dice=0.0000, Jaccard=0.0000
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x2:
+树突: Dice=0.0277, Jaccard=0.0140
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x0:
+树突: Dice=0.1537, Jaccard=0.0832
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x19:
+树突: Dice=0.3333, Jaccard=0.2000
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x25:
+树突: Dice=0.0746, Jaccard=0.0388
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x24:
+树突: Dice=0.0000, Jaccard=0.0000
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x30:
+树突: Dice=0.3729, Jaccard=0.2292
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x18:
+树突: Dice=0.5698, Jaccard=0.3984
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x1:
+树突: Dice=0.2028, Jaccard=0.1129
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x15:
+树突: Dice=0.5146, Jaccard=0.3464
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x29:
+树突: Dice=0.0000, Jaccard=0.0000
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x28:
+树突: Dice=0.0000, Jaccard=0.0000
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x14:
+树突: Dice=0.2800, Jaccard=0.1628
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x16:
+树突: Dice=0.1651, Jaccard=0.0900
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x17:
+树突: Dice=0.1042, Jaccard=0.0550
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x13:
+树突: Dice=0.0946, Jaccard=0.0496
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x12:
+树突: Dice=0.4257, Jaccard=0.2704
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x9:
+树突: Dice=0.4798, Jaccard=0.3156
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x10:
+树突: Dice=0.4805, Jaccard=0.3162
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x11:
+树突: Dice=0.3543, Jaccard=0.2153
+棘突: Dice=0.0000, Jaccard=0.0000
+
+图像 x8:
+树突: Dice=0.1439, Jaccard=0.0775
+棘突: Dice=0.0000, Jaccard=0.0000

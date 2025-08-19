@@ -1,0 +1,96 @@
+{
+  "image_name": "x0.tif",
+  "timestamp": "2025-03-20 23:13:46",
+  "slice_metrics": {
+    "slice_8": {
+      "semi_supervised": {
+        "dendrite": {
+          "dice": 0.0,
+          "jaccard": 0.0,
+          "precision": 0,
+          "recall": 0.0,
+          "hausdorff": Infinity
+        },
+        "spine": {
+          "dice": 0.20437479595168137,
+          "jaccard": 0.11381818181818182,
+          "precision": 0.18466076696165193,
+          "recall": 0.22880116959064328,
+          "hausdorff": 69.6419413859206
+        }
+      },
+      "original": {
+        "dendrite": {
+          "dice": 0.39819004524886875,
+          "jaccard": 0.24858757062146894,
+          "precision": 0.24858757062146894,
+          "recall": 1.0,
+          "hausdorff": 11.661903789690601
+        },
+        "spine": {
+          "dice": 0.00291970802919708,
+          "jaccard": 0.0014619883040935672,
+          "precision": 1.0,
+          "recall": 0.0014619883040935672,
+          "hausdorff": 194.6175737183053
+        }
+      },
+      "improvement": {
+        "dendrite_dice": -0.39819004524886875,
+        "spine_dice": 0.2014550879224843
+      }
+    },
+    "slice_13": {
+      "semi_supervised": {
+        "dendrite": {
+          "dice": 0.0390625,
+          "jaccard": 0.0199203187250996,
+          "precision": 0.8450704225352113,
+          "recall": 0.019993335554815063,
+          "hausdorff": 270.7027890510181
+        },
+        "spine": {
+          "dice": 0.15433726578764748,
+          "jaccard": 0.08362159723266657,
+          "precision": 0.1339436280414358,
+          "recall": 0.18205631958087753,
+          "hausdorff": 271.02951868754076
+        }
+      },
+      "original": {
+        "dendrite": {
+          "dice": 0.39187439300744575,
+          "jaccard": 0.24368394564670356,
+          "precision": 0.2587920897915553,
+          "recall": 0.8067310896367877,
+          "hausdorff": 62.24146527838174
+        },
+        "spine": {
+          "dice": 0.0006457862447529867,
+          "jaccard": 0.00032299741602067185,
+          "precision": 0.023255813953488372,
+          "recall": 0.0003274394237066143,
+          "hausdorff": 472.4457640830321
+        }
+      },
+      "improvement": {
+        "dendrite_dice": -0.35281189300744575,
+        "spine_dice": 0.1536914795428945
+      }
+    }
+  },
+  "average_metrics": {
+    "semi_supervised": {
+      "dendrite_dice": 0.01953125,
+      "spine_dice": 0.17935603086966442
+    },
+    "original": {
+      "dendrite_dice": 0.3950322191281572,
+      "spine_dice": 0.0017827471369750334
+    },
+    "improvement": {
+      "dendrite_dice": -0.3755009691281572,
+      "spine_dice": 0.17757328373268938
+    }
+  }
+}
